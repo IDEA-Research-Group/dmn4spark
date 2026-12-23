@@ -76,6 +76,13 @@
             <version>7.14.0</version>
         </dependency>
 
+        <!-- Spark 3.5.8 needs jackson-core 2.15 or later, but Maven resolves 2.14.3 through avro,
+             and reading JSON then fails with NoClassDefFoundError: StreamReadConstraints -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-core</artifactId>
+            <version>2.18.13</version>
+        </dependency>
     </dependencies>
 
     <repositories>
