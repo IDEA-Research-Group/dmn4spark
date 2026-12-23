@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper below.
+title: dmn4spark
+type: software
+authors:
+- family-names: Valencia-Parra
+  given-names: Álvaro
+- family-names: Parody
+  given-names: Luisa
+- family-names: Varela-Vaca
+  given-names: Ángel Jesús
+- family-names: Caballero
+  given-names: Ismael
+- family-names: Gómez-López
+  given-names: María Teresa
+repository-code: https://github.com/IDEA-Research-Group/dmn4spark
+preferred-citation:
+  type: article
+  title: 'DMN4DQ: When data quality meets DMN'
+  authors:
+  - family-names: Valencia-Parra
+    given-names: Álvaro
+  - family-names: Parody
+    given-names: Luisa
+  - family-names: Varela-Vaca
+    given-names: Ángel Jesús
+  - family-names: Caballero
+    given-names: Ismael
+  - family-names: Gómez-López
+    given-names: María Teresa
+  doi: 10.1016/j.dss.2020.113450
+  journal: Decision Support Systems
+  volume: 141
+  start: '113450'
+  year: 2021
+  month: 2
